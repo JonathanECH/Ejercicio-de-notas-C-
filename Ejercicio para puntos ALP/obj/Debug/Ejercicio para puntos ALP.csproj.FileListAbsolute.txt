@@ -1,0 +1,8 @@
+D:\Users\jonat\Documents\SharpDevelop Projects\Ejercicio para puntos ALP\Ejercicio para puntos ALP\obj\Debug\Ejercicio para puntos ALP.csprojResolveAssemblyReference.cache
+D:\Users\jonat\Documents\SharpDevelop Projects\Ejercicio para puntos ALP\Ejercicio para puntos ALP\obj\Debug\Ejercicio_para_puntos_ALP.MainForm.resources
+D:\Users\jonat\Documents\SharpDevelop Projects\Ejercicio para puntos ALP\Ejercicio para puntos ALP\obj\Debug\Ejercicio para puntos ALP.csproj.GenerateResource.Cache
+D:\Users\jonat\Documents\SharpDevelop Projects\Ejercicio para puntos ALP\Ejercicio para puntos ALP\bin\Debug\Ejercicio para puntos ALP.exe.config
+D:\Users\jonat\Documents\SharpDevelop Projects\Ejercicio para puntos ALP\Ejercicio para puntos ALP\bin\Debug\Ejercicio para puntos ALP.exe
+D:\Users\jonat\Documents\SharpDevelop Projects\Ejercicio para puntos ALP\Ejercicio para puntos ALP\bin\Debug\Ejercicio para puntos ALP.pdb
+D:\Users\jonat\Documents\SharpDevelop Projects\Ejercicio para puntos ALP\Ejercicio para puntos ALP\obj\Debug\Ejercicio para puntos ALP.exe
+D:\Users\jonat\Documents\SharpDevelop Projects\Ejercicio para puntos ALP\Ejercicio para puntos ALP\obj\Debug\Ejercicio para puntos ALP.pdb
